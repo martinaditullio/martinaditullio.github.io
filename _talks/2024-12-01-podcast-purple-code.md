@@ -1,5 +1,5 @@
 ---
-title/título: "Episode 17: “With Martina Di Tullio”"
+title/título: "Episode 17: With Martina Di Tullio"
 type/tipo: "Podcast"
 permalink: /talks/2024-12-01-podcast-purple-code
 venue/evento: "Weizenbaum Institut"
