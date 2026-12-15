@@ -10,6 +10,11 @@ var addressPoints = [
     13.3951309
   ],
   [
+    "Digitalization in the Andes: An Ethnography of the Incorporation of Digital Technologies in Rural-Indigenous Communities in NW Argentina<br />Max Planck Institut of Geoanthropology; Jena, Germany",
+    50.9281717,
+    11.5879359
+  ],
+  [
     "Episodio 4. Patrimonio cultural<br />Facultad de Filosof\u00eda y Letras, Universidad de Buenos Aires; Online",
     43.5904719,
     3.8595132
