@@ -31,7 +31,7 @@ Teaching / Docencia
 * 2025-actualidad: educadora en el Bachillerato Popular Atuel (Enseñanza Media), Capital Federal. 
 * 2023-2025: adscripta graduada en Antropología Sistemática III: sistemas simbólicos (cátedra Wright), Facultad de Filosofía y Letras, UBA. 
 * 2022-2023: profesora de Sociology en Saint Brendan’s College (Enseñanza Media), Capital Federal. 
-* 2020-2022: profesora provisoria de Comunicación, cultura y sociedad en el Instituto Enrico Fermi (Enseñanza Media), Quilmes, Prov. Buenos Aires.
+* 2020-2022: profesora de Comunicación, cultura y sociedad en el Instituto Enrico Fermi (Enseñanza Media), Quilmes, Prov. Buenos Aires.
 * 2020-2022: adscripta en Sistemas Socioculturales de América II (cátedra Boixadós), Facultad de Filosofía y Letras, UBA. 
 * 2021: profesora de Taller de Comunicación, Instituto Enrico Fermi (Enseñanza Media), Quilmes, Prov. Buenos Aires. 
   
