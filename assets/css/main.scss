@@ -36,3 +36,12 @@
     "layout/archive",
     "layout/sidebar"
 ;
+
+SCSS
+.page__footer {
+  display: none !important;
+}
+
+.sidebar {
+  padding-bottom: 1em !important;
+}
