@@ -1,5 +1,5 @@
 ---
-title/título: "S2E5: Connectivity and Culture: Digital Anthropology in Rural Argentina”
+title/título: "S2E5. Connectivity and Culture. Digital Anthropology in Rural Argentina”
 type/tipo: "Podcast"
 permalink: /talks/2025-08-01-podcast-internet-futures
 venue/evento: "Researching Digital, Interculturality, Cooperatively (ReDICO)"
